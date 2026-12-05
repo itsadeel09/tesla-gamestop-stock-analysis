@@ -63,6 +63,15 @@ The project includes four visualizations:
 
 The visualizations cover historical data up to June 2021, as specified in the assignment.
 
+### Tesla Stock and Revenue Dashboard
+
+![Tesla Dashboard](tesla_dashboard.png)
+
+### GameStop Stock and Revenue Dashboard
+
+![GameStop Dashboard](gamestop_dashboard.png)
+
+
 ## Project Notebook
 
 [View the Jupyter Notebook](Revenue%20Data%20and%20Building%20a%20Dashboard.ipynb)
